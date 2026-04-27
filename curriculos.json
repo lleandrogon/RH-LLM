@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Ana Clara Santos",
+    "area": "Desenvolvimento de Software",
+    "summary": "Profissional com 4 anos de experiência em desenvolvimento de software, especializada em soluções web completas, com habilidades em front-end e back-end",
+    "skills": [
+      "React",
+      "Vue.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Java",
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Firebase",
+      "Redis",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Jest",
+      "Cypress",
+      "Selenium"
+    ],
+    "education": "Bacharelado em Sistemas de Informação pela Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio) e Curso Técnico em Informática pela Escola Técnica Estadual do Rio de Janeiro (FAETEC)",
+    "interview_questions": "Como você lida com a complexidade de um sistema de grande escala? Quais são as suas principais habilidades em front-end e back-end? Como você garante a segurança e a escalabilidade de uma aplicação web?",
+    "strengths": [
+      "Experiência em desenvolvimento de software",
+      "Habilidades em front-end e back-end",
+      "Conhecimento em tecnologias emergentes",
+      "Experiência em trabalho em equipe"
+    ],
+    "areas_for_development": [
+      "Falta de experiência em Power BI ou outras ferramentas de visualização de dados",
+      "Limitada experiência em ambientes ágeis (Scrum, Kanban)"
+    ],
+    "important_considerations": [
+      "Verificar a experiência prática em frameworks como React, Node.js e Django",
+      "Avaliar a capacidade de trabalhar em equipe e comunicar-se de forma eficaz"
+    ],
+    "final_recommendations": "Recomendo que Ana Clara Santos seja considerada para a vaga de Desenvolvedor(a) Full Stack, pois ela apresenta habilidades e experiência relevantes para o cargo. No entanto, é importante avaliar sua capacidade de trabalhar em equipe e comunicar-se de forma eficaz, além de verificar sua experiência prática em frameworks como React, Node.js e Django.",
+    "score": 8.5
+  }
+]
