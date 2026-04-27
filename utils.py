@@ -111,7 +111,7 @@ def save_job_to_csv(data, filename):
             writer.writeheader()
         writer.writerow(data)
 
-def load_csv(csv_path):
+def load_job(csv_path):
     try:
         df = pd.read_csv(csv_path, sep = ";", encoding = "utf-8")
         job = df.iloc[-1]

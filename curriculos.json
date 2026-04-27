@@ -40,5 +40,87 @@
     ],
     "final_recommendations": "Recomendo que Ana Clara Santos seja considerada para a vaga de Desenvolvedor(a) Full Stack, pois ela apresenta habilidades e experiência relevantes para o cargo. No entanto, é importante avaliar sua capacidade de trabalhar em equipe e comunicar-se de forma eficaz, além de verificar sua experiência prática em frameworks como React, Node.js e Django.",
     "score": 8.5
+  },
+  {
+    "name": "Thomas A. Anderson",
+    "area": "Desenvolvimento de Software e Análise de Dados",
+    "summary": "Profissional de tecnologia com 5 anos de experiência em desenvolvimento de software e análise de dados, comprometido em aplicar habilidades técnicas em projetos inovadores e contribuir para soluções orientadas por dados.",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "React",
+      "Node.js",
+      "Django",
+      "Git",
+      "Docker",
+      "Jupyter Notebook",
+      "Power BI",
+      "AWS",
+      "Google Cloud Platform"
+    ],
+    "education": "Bacharelado em Ciência da Computação pela Universidade de São Paulo (USP), com TCC em 'Otimização de Algoritmos de Machine Learning para Previsão de Demanda em Varejo'.",
+    "interview_questions": "1. Como você lidaria com um projeto que requer a integração de várias tecnologias diferentes? 2. Você poderia explicar sua experiência com testes automatizados e como você os implementa em seus projetos? 3. Como você prioriza e gerencia suas tarefas em um ambiente ágil?",
+    "strengths": [
+      "Experiência em desenvolvimento de software e análise de dados",
+      "Conhecimento em linguagens de programação como Python, JavaScript e SQL",
+      "Familiaridade com frameworks como React, Node.js e Django",
+      "Experiência com serviços de nuvem como AWS e Google Cloud Platform"
+    ],
+    "areas_for_development": [
+      "Aprofundar conhecimentos em machine learning e big data",
+      "Desenvolver habilidades em liderança e gerenciamento de equipes"
+    ],
+    "important_considerations": [
+      "Verificar a experiência prática em ambientes ágeis e colaborativos",
+      "Avaliar a capacidade de aprender e se adaptar a novas tecnologias e ferramentas"
+    ],
+    "final_recommendations": "O candidato apresenta uma boa combinação de habilidades técnicas e experiência prática, tornando-o um forte candidato para a vaga de Desenvolvedor Full Stack. Recomenda-se realizar uma entrevista para avaliar melhor sua capacidade de trabalhar em equipe e sua experiência em ambientes ágeis.",
+    "score": 8.5
+  },
+  {
+    "name": "Thomas A. Anderson",
+    "area": "Desenvolvimento de Software e Análise de Dados",
+    "summary": "Profissional de tecnologia com 5 anos de experiência em desenvolvimento de software e análise de dados, buscando ingressar no curso de Pós-Graduação em Ciência de Dados e Inteligência Artificial",
+    "skills": [
+      "Python",
+      "Java",
+      "JavaScript",
+      "SQL",
+      "React",
+      "Node.js",
+      "Django",
+      "MySQL",
+      "MongoDB",
+      "PostgreSQL",
+      "Git",
+      "Docker",
+      "Jupyter Notebook",
+      "Power BI",
+      "AWS",
+      "Google Cloud Platform",
+      "Pandas",
+      "NumPy",
+      "Tableau"
+    ],
+    "education": "Bacharelado em Ciência da Computação pela Universidade de São Paulo (USP)",
+    "interview_questions": "Perguntas para explorar melhor o perfil do candidato: 1) Como você aplicaria habilidades técnicas em projetos inovadores? 2) Quais são suas expectativas em relação ao curso de Pós-Graduação em Ciência de Dados e Inteligência Artificial? 3) Como você trabalha em equipe e quais são suas habilidades de comunicação?",
+    "strengths": [
+      "Experiência em desenvolvimento de software e análise de dados",
+      "Conhecimento em linguagens de programação e frameworks",
+      "Familiaridade com serviços de nuvem e versionamento de código",
+      "Certificações relevantes",
+      "Projetos pessoais e contribuições open source"
+    ],
+    "areas_for_development": [
+      "Necessidade de aprofundar conhecimentos em machine learning e big data",
+      "Desenvolver habilidades de liderança e gestão de projetos"
+    ],
+    "important_considerations": [
+      "Verificar a compatibilidade do perfil do candidato com a cultura da empresa",
+      "Avaliar a capacidade do candidato de trabalhar em equipe e colaborar com outros departamentos"
+    ],
+    "final_recommendations": "Recomenda-se seguir com a entrevista para avaliar melhor as habilidades técnicas e pessoais do candidato, além de discutir expectativas e objetivos",
+    "score": 8.5
   }
 ]
